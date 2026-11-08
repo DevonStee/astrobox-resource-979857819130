@@ -27,6 +27,29 @@
     }
   ],
   "downloads": {
+    "xmrw6": {
+      "version": "0.0.3",
+      "file_name": "downloads/MD Liquid RW6.face",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "0.0.0",
+          "content": "新增 REDMI Watch 6 支持"
+        },
+        {
+          "version": "0.0.1",
+          "content": "修复卡顿, 水面晃起来更大更灵动"
+        },
+        {
+          "version": "0.0.2",
+          "content": "RW6 去掉转腕, 水位仍然随电量变, 画面更稳"
+        },
+        {
+          "version": "0.0.3",
+          "content": "修正 REDMI Watch 6 屏幕四角内容被切的问题"
+        }
+      ]
+    },
     "xmb10": {
       "version": "0.0.2",
       "file_name": "downloads/MD Liquid.face",
@@ -122,25 +145,6 @@
         {
           "version": "0.0.2",
           "content": "修正水流方向, 水和浮标晃得更自然, 安装包更小"
-        }
-      ]
-    },
-    "xmrw6": {
-      "version": "0.0.2",
-      "file_name": "downloads/MD Liquid RW6.face",
-      "versionCode": 2,
-      "updatelogs": [
-        {
-          "version": "0.0.0",
-          "content": "新增 REDMI Watch 6 支持"
-        },
-        {
-          "version": "0.0.1",
-          "content": "修复卡顿, 水面晃起来更大更灵动"
-        },
-        {
-          "version": "0.0.2",
-          "content": "RW6 去掉转腕, 水位仍然随电量变, 画面更稳"
         }
       ]
     }
