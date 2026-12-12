@@ -150,6 +150,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "MD LIQUID",
+        "description": "MD LIQUID — time floating on water, blue, pink and yellow\nHours and minutes float on the water surface, and the water level shows battery; blue, pink and yellow colors.\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate (4th update, 2026.11.6): made the water flow and buoyancy more visible and pronounced, smooth animation, except REDMI Watch 6\nTo see the animations, AOD and how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
